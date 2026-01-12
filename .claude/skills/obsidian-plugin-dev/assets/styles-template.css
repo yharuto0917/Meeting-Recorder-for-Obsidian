@@ -1,0 +1,41 @@
+/* Custom plugin styles */
+
+.my-plugin-container {
+    padding: 1em;
+}
+
+.my-plugin-header {
+    font-weight: bold;
+    margin-bottom: 0.5em;
+}
+
+.my-plugin-content {
+    line-height: 1.5;
+}
+
+/* Button styles */
+.my-plugin-button {
+    margin: 0.5em;
+}
+
+/* Modal styles */
+.my-plugin-modal {
+    max-width: 600px;
+}
+
+/* Status bar styles */
+.my-plugin-statusbar {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+}
+
+/* Custom view styles */
+.my-plugin-view {
+    padding: 1em;
+    overflow-y: auto;
+}
+
+.my-plugin-view h4 {
+    margin-bottom: 1em;
+}
