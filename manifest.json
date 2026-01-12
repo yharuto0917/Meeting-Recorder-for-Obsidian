@@ -1,0 +1,11 @@
+{
+  "id": "ai-meeting-recorder",
+  "name": "AI Meeting Recorder",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "AI-powered meeting transcription and summarization using OpenAI Whisper and Google Gemini API. Record meetings, transcribe with speaker identification, and generate intelligent summaries automatically.",
+  "author": "",
+  "authorUrl": "",
+  "fundingUrl": "",
+  "isDesktopOnly": true
+}

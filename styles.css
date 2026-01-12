@@ -1,0 +1,179 @@
+/* AI Meeting Recorder Styles */
+
+.ai-meeting-recorder-view {
+	padding: 16px;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+}
+
+.recorder-header {
+	margin-bottom: 16px;
+}
+
+.recorder-header h2 {
+	margin: 0;
+	font-size: 1.5em;
+}
+
+.recorder-status {
+	margin-bottom: 16px;
+	padding: 8px 12px;
+	border-radius: 4px;
+	background-color: var(--background-secondary);
+}
+
+.recorder-status .status-idle {
+	color: var(--text-muted);
+}
+
+.recorder-status .status-recording {
+	color: var(--color-red);
+	font-weight: 500;
+}
+
+.recorder-status .status-paused {
+	color: var(--color-yellow);
+	font-weight: 500;
+}
+
+.recorder-controls {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.input-group {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.input-group label {
+	font-weight: 500;
+}
+
+.input-group input {
+	padding: 8px 12px;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 4px;
+	background-color: var(--background-primary);
+	color: var(--text-normal);
+}
+
+.recorder-controls button {
+	padding: 12px 24px;
+	font-size: 1em;
+	border-radius: 4px;
+	cursor: pointer;
+	transition: opacity 0.2s;
+}
+
+.recorder-controls button:hover {
+	opacity: 0.8;
+}
+
+.recording-timer {
+	font-size: 1.5em;
+	font-weight: 500;
+	text-align: center;
+	padding: 16px;
+	background-color: var(--background-secondary);
+	border-radius: 4px;
+}
+
+/* Progress indicators */
+.progress-bar {
+	width: 100%;
+	height: 8px;
+	background-color: var(--background-secondary);
+	border-radius: 4px;
+	overflow: hidden;
+	margin: 8px 0;
+}
+
+.progress-bar-fill {
+	height: 100%;
+	background-color: var(--interactive-accent);
+	transition: width 0.3s ease;
+}
+
+/* Waveform */
+.waveform-container {
+	background-color: var(--background-secondary);
+	border-radius: 4px;
+	padding: 12px;
+	margin: 12px 0;
+}
+
+.waveform-canvas {
+	width: 100%;
+	height: 80px;
+	border-radius: 4px;
+}
+
+/* File cards */
+.file-card {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 12px;
+	background-color: var(--background-secondary);
+	border-radius: 4px;
+	border: 1px solid var(--background-modifier-border);
+	margin: 8px 0;
+	transition: border-color 0.2s;
+}
+
+.file-card:hover {
+	border-color: var(--interactive-accent);
+}
+
+.file-info {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex: 1;
+}
+
+.file-title {
+	font-weight: 500;
+	color: var(--text-normal);
+}
+
+.file-path {
+	font-size: 0.9em;
+	color: var(--text-muted);
+	font-family: var(--font-monospace);
+}
+
+/* Notifications */
+.recorder-notification {
+	padding: 12px;
+	border-radius: 4px;
+	margin: 8px 0;
+}
+
+.recorder-notification.success {
+	background-color: var(--background-modifier-success);
+}
+
+.recorder-notification.error {
+	background-color: var(--background-modifier-error);
+}
+
+.recorder-notification.warning {
+	background-color: var(--background-modifier-warning);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+	.ai-meeting-recorder-view {
+		padding: 12px;
+	}
+
+	.recorder-controls button {
+		padding: 10px 20px;
+		font-size: 0.95em;
+	}
+}

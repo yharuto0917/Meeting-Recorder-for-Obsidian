@@ -1,0 +1,45 @@
+[project]
+name = "ai-meeting-recorder-backend"
+version = "1.0.0"
+description = "Python backend for AI Meeting Recorder Obsidian plugin"
+requires-python = ">=3.9"
+dependencies = [
+    "openai-whisper>=20231117",
+    "google-generativeai>=0.3.0",
+    "numpy>=1.24.0",
+]
+
+[project.optional-dependencies]
+diarization = [
+    "pyannote.audio>=3.0",
+]
+audio = [
+    "librosa>=0.10.0",
+]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.21.0",
+    "black>=23.0.0",
+    "mypy>=1.5.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.black]
+line-length = 100
+target-version = ['py39']
+
+[tool.mypy]
+python_version = "3.9"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+asyncio_mode = "auto"
